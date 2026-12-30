@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Day for My Bubblegum 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+*{box-sizing:border-box}body{margin:0;color:#704b5d;font-family:Georgia,serif;background:radial-gradient(circle at 10% 5%,#ffd9e7,transparent 28rem),radial-gradient(circle at 90% 30%,#e9dcff,transparent 30rem),linear-gradient(145deg,#fff9fb,#ffedf3 55%,#f7f0ff)}
+.wrap{width:min(900px,calc(100% - 28px));margin:auto}.hero{min-height:85vh;display:grid;place-items:center;text-align:center;padding:50px 10px}.heart{font-size:4rem;animation:beat 1.5s infinite}h1{font-size:clamp(3rem,10vw,6rem);font-weight:normal;color:#c56e91;margin:14px 0}h1 em{display:block;font-size:.48em;color:#a88bc8}.hero p,.copy{font-size:1.08rem;line-height:2;color:#927385;max-width:680px;margin:20px auto}.panel{margin:24px auto;padding:clamp(23px,5vw,44px);border:1px solid #f1d6e2;border-radius:27px;background:#ffffffc9;box-shadow:0 18px 55px #b978971c;backdrop-filter:blur(12px)}.kicker{text-align:center;font:600 .68rem Arial;letter-spacing:.2em;text-transform:uppercase;color:#c27d99}h2{text-align:center;font-size:clamp(1.8rem,5vw,2.5rem);font-weight:normal;color:#a96686;margin:12px 0 25px}.copy{text-align:center}.copy p{margin:0 0 16px}.pink{color:#c56f91;font-style:italic}.note,.gift{background:linear-gradient(135deg,#fff0f5,#f7efff);border:1px solid #efd5e2;border-radius:20px;padding:22px;line-height:1.9;margin:22px auto;text-align:center}.schedule{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stop{padding:17px;border-radius:17px;background:#fff8fb;border:1px solid #f1dce6;display:flex;gap:12px}.stop b{display:block;color:#aa6d89;font-weight:normal;margin-bottom:5px}.stop small{font: .86rem/1.6 Arial;color:#927b87}.poem{white-space:pre-line;text-align:center;line-height:2.05;font-size:1.08rem;color:#795b6b}.poem strong{font-weight:normal;color:#c36d91;font-style:italic}.music{position:fixed;z-index:5;right:12px;bottom:12px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;background:#fffaf2ed;border:1px solid #efd3df;border-radius:18px;padding:9px 12px;box-shadow:0 8px 25px #9f6d8522}.music button,.soft{border:0;border-radius:99px;background:linear-gradient(120deg,#e987a8,#b79bda);color:white;padding:10px 14px;cursor:pointer}.vol{font: .72rem Arial;color:#a36f88}.vol input{width:80px;accent-color:#dc83a5}.game{max-width:620px;margin:auto;text-align:center;font: .9rem/1.6 Arial;color:#927b87}.arena{height:190px;position:relative;overflow:hidden;border-radius:18px;border:1px solid #f0d1df;background:linear-gradient(#fff8fc,#f9efff);margin:15px 0;touch-action:manipulation}.basket{position:absolute;bottom:20px;left:50%;font-size:2.4rem;transform:translateX(-50%)}.fall{position:absolute;top:-30px;font-size:1.7rem;animation:drop 3.5s linear forwards}.controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.msg{min-height:25px;color:#ad6e8b;font-style:italic;margin-top:10px}footer{text-align:center;padding:30px 10px 100px;color:#b18b9d;font: .7rem Arial;letter-spacing:.12em}@keyframes beat{18%{transform:scale(1.13)}34%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes drop{to{transform:translateY(240px);opacity:.2}}@media(max-width:600px){.schedule{grid-template-columns:1fr}.music{left:8px;right:8px;justify-content:center}}
+h1,h2,.lovefont{font-family:'Dancing Script',Georgia,cursive}
+body.locked{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:auto;padding:20px;text-align:center;background:radial-gradient(circle at 50% 40%,#fff3f8,#ffc9de 60%,#d9c2f5);transition:opacity .9s,visibility .9s}
+.intro.gone{opacity:0;visibility:hidden}
+.intro h2{font-size:clamp(2.2rem,9vw,3.4rem);margin:8px 0;color:#b0507a}
+.intro p{line-height:1.8;margin:8px auto;max-width:360px}
+.seal{border:0;background:none;cursor:pointer;width:min(270px,75vw);height:180px;position:relative;margin:26px auto;display:block;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 16px 20px #a54f7640)}
+.env{position:absolute;inset:0;border-radius:14px;background:linear-gradient(32deg,#ffe3ee 49.5%,transparent 50%),linear-gradient(-32deg,#ffdbe9 49.5%,transparent 50%),#fff0f6}
+.flap{position:absolute;left:0;right:0;top:0;height:105px;background:#ffb8d2;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+.wax{position:absolute;left:50%;top:92px;transform:translate(-50%,-50%);font-size:3.2rem;animation:beat 1.5s infinite;transition:opacity .3s}
+.opening .flap{transform:rotateX(180deg)}.opening .wax{opacity:0}
+.love{position:fixed;pointer-events:none;z-index:30;animation:rise var(--t) linear forwards}
+.reason{font-size:1.5rem;min-height:3.2em;color:#b0507a;margin:14px 0}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes rise{to{transform:translateY(-105vh) rotate(25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.seal,.wax,.heart{animation:none}.love{display:none}}
+.back{position:absolute;inset:0;border-radius:14px;background:#f59dbd}
+.paper{position:absolute;left:14px;right:14px;top:14px;height:150px;padding-top:14px;border-radius:10px;background:#fffdf8;color:#b0507a;font-size:1.35rem;transition:transform .8s .5s}
+.paper small{display:block;font-size:1.05rem;margin-top:6px}
+.env{clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.opening .paper{transform:translateY(-78px)}
+.opening .seal{animation:none;margin-top:100px}.opening .hint{visibility:hidden}
+.letter{width:min(430px,100%);margin:auto;padding:28px 24px;border-radius:18px;background:#fffdf8;border:2px dashed #f2a9c4;box-shadow:0 20px 50px #a54f7640;animation:unfold .7s ease-out}
+.letter[hidden]{display:none}.letter h3{font-size:2rem;margin:0 0 8px;color:#b0507a}
+.letter .sign{font-size:1.5rem;color:#b0507a}
+@keyframes unfold{from{opacity:0;transform:translateY(40px) scale(.85)}}
+@media(prefers-reduced-motion:reduce){.letter{animation:none}}
+.flap{z-index:1;transition:transform .7s,z-index 0s .35s}.opening .flap{z-index:-1}.wax{z-index:2}
+#arena{display:block;width:100%;max-width:360px;height:auto;aspect-ratio:6/7;margin:14px auto;touch-action:none;cursor:pointer;user-select:none}
+.meter{height:14px;max-width:360px;margin:6px auto;border-radius:99px;background:#f7dfe9;overflow:hidden}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e987a8,#b79bda);transition:width .25s}
+</style></head><body>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle"><div>
+<h2 id="introTitle">Psst, Bubblegum…</h2><p>Your Toad left you a letter. It's sealed with a kiss, and only you're allowed to open it.</p>
+<button class="seal" id="seal" onclick="openLetter()" aria-label="Open your love letter"><span class="back"></span><span class="paper lovefont">For my Bubblegum 💗<small>you are so loved</small></span><span class="env"></span><span class="flap"></span><span class="wax">💗</span></button>
+<p class="lovefont hint" style="font-size:1.6rem">tap the heart, my love</p></div>
+<div class="letter" id="letter" tabindex="-1" hidden><h3 class="lovefont">My sweetest Hina,</h3>
+<p>Before today starts, I want you to know one thing: you don't have to do anything to be loved by me. You already are.</p>
+<p>So come here, get cosy, and let me spend the day with you. Whatever we end up doing, you're the best part of it.</p>
+<p class="lovefont sign">All my love,<br>your Toad 🐸💗</p>
+<button class="soft" onclick="enter()">Come see our day 💕</button></div></div>
+<audio id="music" preload="auto"><source src="music1.mp3" type="audio/mpeg"></audio>
+<div class="music"><button id="musicBtn" onclick="toggleMusic()">♫ Play our song</button><label class="vol">♪ <input id="volume" type="range" min="0" max="100" value="5" oninput="setVolume(this.value)"><output id="volOut">5%</output></label></div>
+<header class="hero wrap"><div><div class="heart">💗</div><div class="kicker">a whole day, just for us</div><h1>My Bubblegum<em>today is yours, sweetheart</em></h1><p>No pressure to make today perfect. I just want you to feel loved, looked after, and reminded that you deserve a day full of little happy moments.</p><span class="gift">a date day with your Toad ♡</span></div></header>
+<main class="wrap">
+<section class="panel" style="text-align:center"><h2>Why I love you</h2><div class="reason lovefont" id="reason" aria-live="polite">Press the button and I'll tell you, sweetheart.</div><button class="soft" onclick="nextReason()">Tell me one 💕</button></section>
+<section class="panel"><div class="kicker">before anything else</div><h2>A little note for my girl</h2><div class="copy">
+<p>My love, I know last night was rough, and I wish I could take the heavy bits off your shoulders and give you the biggest, gentlest hug. You don't have to pretend to be cheerful for me today, and you don't have to keep up with every plan.</p>
+<p>We can play, laugh, be silly, take breaks, or do absolutely nothing for a while. I want you comfortable more than I want any activity done. If your cramps are bothering you, please be gentle with yourself, get cosy, and tell me what would help. I'll happily slow the whole day down.</p>
+<p>You're already my favourite part of today, Bubblegum. The plans are just little excuses to spend time with you. <span class="pink">You are loved exactly as you are, even on the quiet days.</span></p></div><div class="note">♡ Today's tiny promise:<br>I’ll try to make you smile, listen when you need me, and never be upset if you need a rest or a change of plans. No pressure, no rushing. Just us.</div></section>
+<section class="panel"><div class="kicker">our little itinerary</div><h2>A day full of us</h2><div class="copy">A loose little plan for our date. We can shuffle it around whenever we want. The best part is getting to do it together.</div><div class="schedule">
+<div class="stop"><span>🥣</span><div><b>Our hopefully-cereal date</b><small>A cosy breakfast when you wake up. Slow morning, sweet company, and absolutely no hurry.</small></div></div>
+<div class="stop"><span>🎁</span><div><b>Giftie number one</b><small>A little surprise waiting for you in SkyBlock. I hope it makes you grin.</small></div></div>
+<div class="stop"><span>🌋</span><div><b>Crimson Isle dailies</b><small>Two little SkyBlock gremlins getting things done side by side.</small></div></div>
+<div class="stop"><span>⛏️</span><div><b>Mining date</b><small>A peaceful mining session, collecting shiny things and keeping each other company.</small></div></div>
+<div class="stop"><span>💝</span><div><b>Giftie number two</b><small>Another surprise after mining. One giftie clearly wasn't enough for my favourite girl.</small></div></div>
+<div class="stop"><span>🎣</span><div><b>Maybe worm fishing</b><small>If we're in the mood, off to the Crystal Hollows. May the worms be kind.</small></div></div>
+<div class="stop"><span>🎮</span><div><b>Valorant together</b><small>Some rounds, some chaos, and me being very happy you're on my team.</small></div></div>
+<div class="stop"><span>🌙</span><div><b>Shows before bed</b><small>End the day with our little routine, watching something together until we're sleepy.</small></div></div></div><div class="gift">The schedule is optional. The cuddly energy is mandatory. ♡<br><small>(Cuddles currently delivered through long-distance affection.)</small></div></section>
+<section class="panel"><div class="kicker">a poem, just for you</div><h2>For the girl I get to spend today with</h2><div class="poem">If I could wrap this morning up
+In ribbons soft and pink,
+I'd place it gently in your hands
+Before you had to think.
+
+I'd fill the hours up with warmth,
+With laughter, games, and cheer,
+And make a little pocket where
+You'd feel me always near.
+
+I'd send a thousand tiny hearts
+To land beside your name,
+And every one would carry
+A reminder just the same:
+
+That you are not a task to do,
+Or someone who must smile.
+You are my favourite person,
+Worth slowing down the while.
+
+We'll wander through our little worlds,
+Mine beside yours on screen,
+From island skies to mining lights,
+The sweetest date we've seen.
+
+And if the day gets tiring,
+We'll pause and let it be.
+No rare drop or perfect plan
+Means half as much as thee.
+
+I'll cheer you on through every quest,
+I'll save you all the loot,
+I'll be your partner, your biggest fan,
+Your slightly silly Toad to boot.
+
+And when the evening settles in
+And all our games are through,
+I'll still be grateful for the day
+Because I spent it with you.
+
+<strong>So here's my wish, my Bubblegum,
+As simple as can be:
+May today feel soft and safe and bright,
+And full of you and me. 💗</strong></div></section>
+<section class="panel"><h2>Fill Bubblegum's heart ♡</h2><div class="game">
+<p>Drag anywhere on the game (or hold the arrow keys) to move your Toad. Catch hearts to fill the love meter. Gold hearts count for 3, and catching 5 in a row doubles everything. Dodge the rain clouds!</p>
+<div id="hud" aria-live="polite">Love: 0%</div><div class="meter"><i id="fill"></i></div>
+<canvas class="arena" id="arena" aria-label="Heart catching game"></canvas>
+<button class="soft" id="play" onclick="start()">Play 💕</button><div class="msg" id="msg">No timer, no losing. Just catch some love.</div></div></section>
+<section class="panel"><div class="kicker">one last thing</div><h2>My favourite part is you</h2><div class="copy"><p>Whether today turns into a long SkyBlock session, a few Valorant games, a sleepy movie night, or a completely different adventure, I'm going to love it because it's time with you.</p><p>Thank you for being my favourite person to tell things to, laugh with, play with, and dream about. I hope this little page makes you feel even a fraction of how special you are to me.</p><p class="pink">I love you, Hina. Today, tomorrow, and in all the little ordinary days in between.</p></div><div class="gift">For my Bubblegum, from her Toad.<br>One whole day of loving you, in every way I can. 💗</div></section>
+</main><footer>MADE WITH A RIDICULOUS AMOUNT OF LOVE · JUST FOR HINA ♡</footer>
+<script>
+const audio=document.getElementById('music');function setVolume(v){audio.volume=v/100;document.getElementById('volOut').textContent=v+'%'}function toggleMusic(){let b=document.getElementById('musicBtn');if(audio.paused){audio.play().then(()=>b.textContent='♫ Pause our song').catch(()=>b.textContent='♫ Tap to play')}else{audio.pause();b.textContent='♫ Play our song'}}
+const cv=document.getElementById('arena'),cx=cv.getContext('2d'),W=360,H=420,$=id=>document.getElementById(id);
+let px=W/2,target=W/2,items=[],pops=[],love_=0,combo=0,running=false,last=0,next=0,hurt=0,held={};
+const dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;cx.scale(dpr,dpr);
+function text(t,x,y,size,col){cx.font=size+'px serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillStyle=col||'#b0507a';cx.fillText(t,x,y)}
+function draw(){cx.clearRect(0,0,W,H);items.forEach(o=>text(o.e,o.x,o.y,o.kind=='gold'?38:32,'#000'));
+text(hurt>0?'🥺':'🐸',px,H-38,48,'#000');text('🧺',px,H-68,34,'#000');pops.forEach(q=>text(q.t,q.x,q.y,18))}
+function add(){const r=Math.random(),kind=r<.18?'cloud':r<.28?'gold':'heart';items.push({kind,x:24+Math.random()*(W-48),y:-24,v:105+love_*.8+Math.random()*30,e:kind=='cloud'?'🌧️':kind=='gold'?'💛':['💗','💖','💕'][Math.random()*3|0]})}
+function frame(now){if(!running)return;const dt=Math.min((now-last)/1000,.04);last=now;
+target+=((held.ArrowRight?1:0)-(held.ArrowLeft?1:0))*380*dt;target=Math.max(30,Math.min(W-30,target));px+=(target-px)*Math.min(1,dt*18);hurt-=dt;
+next-=dt;if(next<=0){add();next=.8-love_*.003}
+items=items.filter(o=>{o.y+=o.v*dt;if(o.y>H-90&&o.y<H-40&&Math.abs(o.x-px)<38){
+if(o.kind=='cloud'){combo=0;hurt=.7;pops.push({t:'oh no, a hug for you',x:W/2,y:H-120,life:1})}
+else{combo++;const n=(o.kind=='gold'?3:1)*(combo>=5?2:1);love_=Math.min(100,love_+n*3);pops.push({t:'+'+n*3+(combo>=5?' combo!':''),x:o.x,y:o.y-20,life:.8})}return false}return o.y<H+30});
+pops=pops.filter(q=>{q.y-=35*dt;return(q.life-=dt)>0});
+$('hud').textContent='Love: '+love_+'%';$('fill').style.width=love_+'%';
+const notes={25:'Toad is blushing.',50:'Halfway! You are so cute.',75:'Almost full, my love!'};for(const k in notes)if(love_>=k)$('msg').textContent=notes[k];
+if(love_>=100)win();draw();if(running)requestAnimationFrame(frame)}
+function start(){const was=running;items=[];pops=[];love_=0;combo=0;next=0;px=target=W/2;running=true;last=performance.now();$('msg').textContent='Catch that love, Bubblegum!';$('play').textContent='Restart';if(!was)requestAnimationFrame(frame)}
+function win(){running=false;items=[];pops=[{t:'Your heart is full 💗',x:W/2,y:H/2,life:1}];$('play').textContent='Play again';$('msg').textContent='You won a giant kiss and one long cuddle from your Toad. Redeemable any time. 💋';for(let n=0;n<30;n++)setTimeout(()=>love(Math.random()*innerWidth,innerHeight,3+Math.random()*2),n*60)}
+function aim(e){const r=cv.getBoundingClientRect();target=(e.clientX-r.left)/r.width*W}
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);aim(e)});cv.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType=='mouse')aim(e)});
+document.addEventListener('keydown',e=>{if(running&&e.key.startsWith('Arrow')){held[e.key]=true;e.preventDefault()}});document.addEventListener('keyup',e=>delete held[e.key]);
+draw();
+setVolume(5);
+const START=15;audio.currentTime=START;
+audio.addEventListener('loadedmetadata',()=>{if(audio.currentTime<START)audio.currentTime=START});
+audio.addEventListener('ended',()=>{audio.currentTime=START;audio.play()});
+function love(x,y,t){const h=document.createElement('span');h.className='love';h.setAttribute('aria-hidden','true');h.textContent=['💗','💕','💖','💞','🌸'][Math.random()*5|0];h.style.left=x+'px';h.style.top=y+'px';h.style.fontSize=(.8+Math.random())+'rem';h.style.setProperty('--t',t+'s');document.body.appendChild(h);setTimeout(()=>h.remove(),t*1000)}
+document.body.classList.add('locked');document.getElementById('seal').focus();
+const page=[...document.querySelectorAll('.music,header,main,footer')];page.forEach(e=>e.inert=true);
+let opened=false;function openLetter(){if(opened)return;opened=true;const i=document.getElementById('intro');i.classList.add('opening');if(audio.paused)toggleMusic();
+for(let n=0;n<28;n++)setTimeout(()=>love(Math.random()*innerWidth,innerHeight,3+Math.random()*3),n*70);
+setTimeout(()=>{i.firstElementChild.hidden=true;const l=document.getElementById('letter');l.hidden=false;l.focus()},2200)}
+function enter(){document.getElementById('intro').classList.add('gone');document.body.classList.remove('locked');page.forEach(e=>e.inert=false)}
+setInterval(()=>{if(opened&&!document.hidden)love(Math.random()*innerWidth,innerHeight,8+Math.random()*4)},1400);
+document.addEventListener('click',e=>{if(opened&&e.clientX&&!e.target.closest('.arena,button,input'))for(let n=0;n<3;n++)love(e.clientX-20+Math.random()*30,e.clientY-15,1.5+Math.random())});
+const reasons=["The way you make ordinary days feel special.","You're my favourite person to tell things to.","Playing beside you beats any rare drop.","You're soft and lovely, even on the quiet days.","Your company is my favourite place to be.","You're my Bubblegum, and I'm your very lucky Toad."];let r=0;function nextReason(){document.getElementById('reason').textContent=reasons[r++%reasons.length];for(let n=0;n<6;n++)love(Math.random()*innerWidth,innerHeight,3+Math.random()*2)}
+</script></body></html>
